@@ -5,6 +5,25 @@
 Tutte le versioni di acrk-tray, dalla più recente. Le versioni seguono `MAJOR.MINOR.PATCH`;
 il setup di ognuna è nella pagina [Releases](https://github.com/agastal/acrkchallenge-Release/releases).
 
+## [0.23.0] - 2026-12-08
+
+Il tuo profilo di pilota sul sito: statistiche, chilometri e un grado che cresce guidando.
+
+### Novità
+
+- **Il mio profilo** nel menu apre il tuo profilo sul sito: vittorie, record, chilometri guidati e il tuo grado. Lo
+  vedi solo tu, finché non scegli diversamente.
+- **Profilo pubblico sul sito** nelle Impostazioni, spento per default: spuntalo e chiunque può aprire il tuo profilo,
+  e il tuo nome nelle classifiche porta lì con il badge del grado. Puoi toglierlo quando vuoi.
+- Un messaggio quando raggiungi un nuovo grado (Novizio, Amatore, Esperto, Professionista, Campione, Leggenda), con i
+  chilometri guidati.
+
+### Correzioni
+
+- Un altro elenco di stage messo in una sottocartella di Paks o ~mods del gioco ora viene visto: gli stage della
+  community non si installano sopra e l'app ti dice di spostarlo fuori dalla cartella del gioco (prima gli stage
+  potevano sparire dal gioco o mandarlo in crash al caricamento).
+
 ## [0.22.0] - 2026-11-28
 
 Per il Rallye Sanremo: gli stage della community ora sono divisi per località, Sardegna e Sanremo, e scegli tu quali

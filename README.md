@@ -113,6 +113,11 @@ in Settings), or when you press *Prepare the rally* in the Challenges window. A 
 your own in progress is left alone. It keeps a copy of the save first in
 `%LOCALAPPDATA%\acrk-tray\save-backups`. Nothing else in the save is touched.
 
+**Public profile on the site.** Off by default. Only if you turn it on in Settings (*Public profile on the
+site*), the site shows everyone a page with km, grade, runs, favourites, records and places, worked out from what it
+already has; the app only sends the choice. Turn it off whenever you like. *My profile* in the menu opens it for you,
+even while private.
+
 **Community stages.** Only if you choose it from the menu (*Community stages...*), the app
 downloads the organiser's stages from GitHub, checks their signature and SHA-256 and copies them with
 the game closed into the game's `~mods` folder (files `zz_acrxs_*`); with stages installed it asks

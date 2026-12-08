@@ -5,6 +5,25 @@
 Every release of acrk-tray, newest first. Versions follow `MAJOR.MINOR.PATCH`; the setup of
 each one is on the [Releases](https://github.com/agastal/acrkchallenge-Release/releases) page.
 
+## [0.23.0] - 2026-12-08
+
+Your driver profile on the site: statistics, kilometres and a grade that grows as you drive.
+
+### New
+
+- **My profile** in the menu opens your profile on the site: wins, records, kilometres driven and your grade. Only you
+  can see it, until you choose otherwise.
+- **Public profile on the site** in Settings, off by default: tick it and anyone can open your profile, and your name
+  on the boards links to it with your grade's badge. Untick it whenever you like.
+- A message when you reach a new grade (Rookie, Amateur, Expert, Pro, Champion, Legend) with the kilometres you have
+  driven.
+
+### Fixed
+
+- Another list of stages placed in a subfolder of the game's Paks or ~mods is now seen too: the community stages are
+  not installed over it and the app tells you to move it outside the game's folder (before, the stages could vanish
+  from the game or crash it on loading).
+
 ## [0.22.0] - 2026-11-28
 
 For the Rallye Sanremo: the community stages now come in locations, Sardegna and Sanremo, and you choose which ones

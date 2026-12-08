@@ -114,6 +114,10 @@ quando premi *Prepara il rally* nella finestra Sfide. Un Rally Weekend tuo in co
 toccato. Prima tiene una copia del salvataggio in
 `%LOCALAPPDATA%\acrk-tray\save-backups`. Il resto del salvataggio non viene toccato.
 
+**Profilo pubblico sul sito.** Spento per default. Solo se lo attivi in Impostazioni (*Profilo pubblico sul
+sito*), il sito mostra a tutti una pagina con km, grado, prove, preferiti, record e piazzamenti, calcolati da quello
+che ha già; l'app manda solo la scelta. Lo spegni quando vuoi. *Il mio profilo* nel menu la apre per te, anche privata.
+
 **Stage della community.** Solo se lo scegli dal menu (*Stage della community...*), l'app scarica
 da GitHub gli stage dell'organizzatore, ne controlla firma e SHA-256 e li copia a gioco chiuso nella
 cartella `~mods` del gioco (file `zz_acrxs_*`); con degli stage installati controlla su GitHub se ce ne
