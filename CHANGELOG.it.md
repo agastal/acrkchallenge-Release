@@ -5,6 +5,37 @@
 Tutte le versioni di acrk-tray, dalla più recente. Le versioni seguono `MAJOR.MINOR.PATCH`;
 il setup di ognuna è nella pagina [Releases](https://github.com/agastal/acrkchallenge-Release/releases).
 
+## [0.24.0] - 2027-01-01
+
+Correzioni per il Real Rally, gli stage della community a un clic prima del rally, e le risposte dell'organizzatore
+ai tuoi dati per l'assistenza.
+
+### Novità
+
+- **Risposte dell'assistenza** nel menu apre la pagina Assistenza del sito, dove l'organizzatore risponde ai dati
+  che hai inviato; dopo l'invio, un clic sul messaggio apre direttamente la tua risposta.
+- **Meno immagini inviate**: una prova che vale solo per il time attack parte senza screenshot. Vanno solo con le prove
+  che possono contare in una sfida, e con quelle che il gioco non ha salvato.
+- Una sfida su uno stage della community che non hai lo dice nella finestra Sfide, e non lascia avviare un tentativo
+  che andrebbe perso.
+- Togliendo una località in «Stage della community», l'app avvisa se serve a un Real Rally che devi ancora correre.
+- Quando un Real Rally annunciato si corre su **stage della community** che non hai, l'app te lo dice appena è
+  pubblicato, con il giorno di apertura: un clic sul messaggio apre la finestra con la località già spuntata.
+
+### Correzioni
+
+- Real Rally: tornare al menu principale a metà prova e rifarla ora ritira la prova, come vuole il regolamento:
+  ogni prova al primo colpo. Prima il tentativo abbandonato non veniva contato.
+- Un'altra lista di stage costruita con gli stessi strumenti degli stage della community, ma non nostra, ora viene
+  riconosciuta: gli stage della community non vengono installati sopra e l'app te lo segnala (prima i nostri stage
+  potevano sparire dal gioco).
+- Real Rally: uno stage di un altro mod guidato in un Rally Weekend non fa più arrivare le prove del rally come
+  semplice time attack, né blocca «Prepara il rally».
+- Un Real Rally pubblicato ma non ancora aperto non viene più scritto nel gioco prima dell'apertura: le prove
+  guidate in anticipo non avrebbero contato.
+- «Stage della community» non sfarfalla più durante lo scarico.
+- Circuiti a giri (Livigno): al sito arriva il tuo giro migliore. Prima arrivava l'ultimo.
+
 ## [0.23.0] - 2026-12-08
 
 Il tuo profilo di pilota sul sito: statistiche, chilometri e un grado che cresce guidando.

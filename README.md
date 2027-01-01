@@ -106,6 +106,11 @@ much snow or water is on the road, and whether it changed. If it did not see the
 before the stage loaded, the picture after the finish goes in its place, whole, with a short
 technical note on why the session screen was missing.
 
+From 0.24.0 the pictures go only with runs that may count in a challenge, and with those the
+game did not save: a run for the time attack only goes without. When in doubt (the app could not
+read the challenges from the site) it sends them, and the site does not keep them if they are
+not needed.
+
 **Rallies prepared by the app.** When the site has an open Real Rally, the app writes it by
 itself (stages, weather, hour, car, rules) into the Rally Weekend of the game's save file, always
 with the game closed (at start, when the game closes and every 30 minutes; it can be turned off

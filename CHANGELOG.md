@@ -5,6 +5,37 @@
 Every release of acrk-tray, newest first. Versions follow `MAJOR.MINOR.PATCH`; the setup of
 each one is on the [Releases](https://github.com/agastal/acrkchallenge-Release/releases) page.
 
+## [0.24.0] - 2027-01-01
+
+Fixes for the Real Rally, the community stages one click away before the rally, and the organiser's answers to your
+diagnostics.
+
+### New
+
+- **Support answers** in the menu opens the site's Support page, where the organiser answers the diagnostics you
+  sent; after sending them, a click on the message opens your answer directly.
+- **Fewer pictures sent**: a run that counts for the time attack only goes without screenshots. They go only with runs
+  that may count in a challenge, and with those the game did not save.
+- A challenge on a community stage you do not have says so in the Challenges window, and does not let you start an
+  attempt that would be lost.
+- Taking a location out in "Community stages", the app warns you when a Real Rally you have still to drive needs it.
+- When an announced Real Rally is driven on **community stages** you do not have, the app tells you as soon as it is
+  published, with the day it opens: a click on the message opens the window with the location already ticked.
+
+### Fixed
+
+- Real Rally: going back to the main menu in the middle of a stage and driving it again now retires that stage, as
+  the rules say: every stage at the first go. Before, the attempt left was not counted.
+- Another list of stages built with the same tools as the community stages, but not ours, is now recognised: the
+  community stages are not installed over it and the app tells you about it (before, our stages could vanish from
+  the game).
+- Real Rally: a stage of another mod driven in a Rally Weekend no longer makes the rally's stages arrive as plain time
+  attack runs, nor stops "Prepare the rally".
+- A Real Rally published but not open yet is no longer written into the game before it opens: stages driven early
+  would not have counted.
+- "Community stages" no longer flickers while downloading.
+- Circuits driven lap after lap (Livigno): your best lap goes to the site. Before, it was the last one.
+
 ## [0.23.0] - 2026-12-08
 
 Your driver profile on the site: statistics, kilometres and a grade that grows as you drive.

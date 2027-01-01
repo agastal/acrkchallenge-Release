@@ -107,6 +107,10 @@ mostrano quanta neve o acqua c'è sulla strada, e se è cambiata. Se non ha vist
 sessione prima del caricamento, l'immagine dopo l'arrivo la sostituisce, intera, con una breve nota
 tecnica sul perché mancava.
 
+Dalla 0.24.0 le immagini vanno solo con le prove che possono contare in una sfida, e con quelle
+che il gioco non ha salvato: una prova del solo time attack parte senza. Nel dubbio (l'app non
+ha potuto leggere le sfide dal sito) le invia, e il sito non le conserva se non servono.
+
 **Rally preparati dall'app.** Quando nel sito c'è un Real Rally aperto, l'app lo scrive da sola
 (prove, meteo, ora, auto, regole) nel Rally Weekend del salvataggio del gioco, sempre a gioco
 chiuso (all'avvio, alla chiusura del gioco e ogni 30 minuti; si spegne in Impostazioni), oppure
